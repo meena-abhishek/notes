@@ -33,7 +33,7 @@ GROUP BY ticker, year
 ORDER BY year DESC;
 ```
 
-`GROUP BY`, as you saw earlier, is all about grouping your data into categories!
+`GROUP BY` is all about grouping your data into categories!
 ```sql
 SELECT ticker, MIN(open) AS min_open
 FROM stock_prices
@@ -41,11 +41,11 @@ GROUP BY ticker
 ORDER BY min_open DESC;
 ```
 
-|WHERE|HAVING|
-|---|---|
-|When It Filters|Values BEFORE Grouping|Values AFTER Grouping|
-|Operates On Data From|Individual Rows|Aggregated Values from Groups of Rows|
-|Example|SELECT username, followers FROM instagram_data WHERE followers > 1000;|SELECT country FROM instagram_data GROUP BY country HAVING AVG(followers) > 100;|
+| WHERE                 | QHWEW                                                                  |                                                                                  |
+| --------------------- | ---------------------------------------------------------------------- | -------------------------------------------------------------------------------- |
+| When It Filters       | Values BEFORE Grouping                                                 | Values AFTER Grouping                                                            |
+| Operates On Data From | Individual Rows                                                        | Aggregated Values from Groups of Rows                                            |
+| Example               | SELECT username, followers FROM instagram_data WHERE followers > 1000; | SELECT country FROM instagram_data GROUP BY country HAVING AVG(followers) > 100; |
 
 ```sql
 SELECT ticker, AVG(open), MIN(open)
@@ -66,15 +66,15 @@ SELECT COUNT(DISTINCT user_id)
 SELECT DISTINCT user_id, age
 ```
 
-|**Operator**|**Description**|**Example**|**Result**|
-|---|---|---|---|
-|+|Addition|15 + 5|20|
-|-|Subtraction|15 - 5|10|
-|*|Multiplication|15 * 5|75|
-|/|Division|15 / 5|3|
-|%|Modulus (Remainder of Division)|14 % 5|4|
-|^|Exponentiation (Not standard in all DBMS)|15 ^ 2|225|
-|- (as a prefix)|Negation|-15|-15|
+| **Operator**    | **Description**                           | **Example** | **Result** |
+| --------------- | ----------------------------------------- | ----------- | ---------- |
+| +               | Addition                                  | 15 + 5      | 20         |
+| -               | Subtraction                               | 15 - 5      | 10         |
+| *               | Multiplication                            | 15 * 5      | 75         |
+| /               | Division                                  | 15 / 5      | 3          |
+| %               | Modulus (Remainder of Division)           | 14 % 5      | 4          |
+| ^               | Exponentiation (Not standard in all DBMS) | 15 ^ 2      | 225        |
+| - (as a prefix) | Negation                                  | -15         | -15        |
 
 - P: Parentheses first
 - E: Exponents (ie. `^`)
@@ -204,12 +204,12 @@ JOIN songs
   ON artists.artist_id = songs.artist_id;
 ```
 
-|Type of Joins|Description|
-|---|---|
-|INNER JOIN|Returns only the **rows with matching values** from both tables.|
-|LEFT JOIN|Returns **all the rows from the left table** and the **matching rows from the right table**.|
-|RIGHT JOIN|Returns **all the rows from the right table** and the **matching rows from the left table**.|
-|FULL OUTER JOIN|Returns all rows when there is a **match in either the left or the right table**. If there is no match, `NULL` values are returned for columns from the table without a match.|
+| Type of Joins   | Description                                                                                                                                                                    |
+| --------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| INNER JOIN      | Returns only the **rows with matching values** from both tables.                                                                                                               |
+| LEFT JOIN       | Returns **all the rows from the left table** and the **matching rows from the right table**.                                                                                   |
+| RIGHT JOIN      | Returns **all the rows from the right table** and the **matching rows from the left table**.                                                                                   |
+| FULL OUTER JOIN | Returns all rows when there is a **match in either the left or the right table**. If there is no match, `NULL` values are returned for columns from the table without a match. |
 
 If there is no matching data in the right table, the result will still include the left table's data with `NULL` values in the columns from the right table.
 

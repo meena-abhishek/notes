@@ -4,21 +4,21 @@
     "type": "split",
     "children": [
       {
-        "id": "23312a6cf56d7c04",
+        "id": "f9f136396fef9917",
         "type": "tabs",
         "children": [
           {
-            "id": "394886f4845e1e2a",
+            "id": "8c60abcb1de07d99",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "data engg/sql.md",
+                "file": "IBM/dl and coa.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "sql"
+              "title": "dl and coa"
             }
           }
         ]
@@ -78,8 +78,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 243,
-    "collapsed": true
+    "width": 243
   },
   "right": {
     "id": "f5391c0917f5f724",
@@ -95,7 +94,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "skills/socket programming.md",
+                "file": "MTP/sarangi/cache 1.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -105,7 +104,7 @@
                 "unlinkedCollapsed": true
               },
               "icon": "links-coming-in",
-              "title": "Backlinks for socket programming"
+              "title": "Backlinks for cache 1"
             }
           },
           {
@@ -170,54 +169,54 @@
       "command-palette:Open command palette": false
     }
   },
-  "active": "394886f4845e1e2a",
+  "active": "a327cd79e091eff2",
   "lastOpenFiles": [
-    "skills/vim.md",
-    "data engg/sql.md",
-    "data engg",
-    "MTP/RAM/Understanding Reduced-Voltage Operation in Modern DRAM Devices.md",
-    "07 - images/verilog_module.png",
-    "cpp.md",
-    "incompetence.md",
-    "jpnese.md",
-    "Placement Stats - MTech CSE'26.pdf",
-    "system companies.md",
-    "Untitled.md",
-    "MTP/smartCM.md",
-    "MTP/MEM_DVFS/HBM_controller.md",
-    "07 - images/HBM_controller.png",
-    "projects/5-stage-pipeline-verilog.md",
-    "07 - images/hazard_forwarding.png",
-    "07 - images/full_pipeline.png",
-    "07 - images/flush_branch_taken.png",
-    "07 - images/LW_hazard_equation.png",
-    "07 - images/LW_hazard.png",
-    "07 - images/forwarding_equation.png",
-    "07 - images/RAW_hazard.png",
-    "07 - images/lw_critical_path.png",
-    "projects/SWE-ML-Systems-1-Year-Plan.md",
-    "projects/rag pr.md",
-    "projects/internship_project_plan.md",
-    "projects/3_project_goals.md",
-    "MTP/HBC.md",
-    "MTP/hazards & instructions.md",
-    "MTP/5 stage pipelining.md",
-    "MTP/MEM_DVFS/hbm_arch.md",
-    "resume/pipeline.md",
-    "MTP/ic desing.md",
-    "resume",
+    "07 - images/unity_points.png",
+    "07 - images/noise_margins.png",
+    "07 - images/binary_no_systems.png",
+    "07 - images/npn_working.png",
+    "07 - images/boostability.png",
+    "IBM/dl and coa.md",
+    "07 - images/bjt_transistors.png",
+    "07 - images/dram_equalizer.png",
+    "07 - images/bjt_transistors.png",
+    "07 - images/bjt_transistors.png",
+    "07 - images/npn_with_battery.png",
+    "07 - images/pn_junctions.png",
+    "IBM/transistors.md",
     "MTP/basic electronics and RC circuits.md",
     "MTP/sarangi/Power and Temperature.md",
     "MTP/leakage_current.md",
-    "MTP/sarangi/memory.md",
+    "MTP/ic desing.md",
+    "skills/cpp.md",
+    "IBM",
+    "resume/pipeline.md",
+    "mtp_report/Untitled.md",
+    "projects/5-stage-pipeline-verilog.md",
+    "MTP/hazards & instructions.md",
+    "MTP/5 stage pipelining.md",
+    "MTP/sarangi/cache.md",
+    "MTP/sarangi/cache_coherency.md",
+    "MTP/sarangi/cache 1.md",
+    "skills/verilog.md",
+    "MTP/RAM/DRAM.md",
+    "MTP/RAM/dram-dvfs.md",
+    "MTP/RAM/Understanding Reduced-Voltage Operation in Modern DRAM Devices.md",
+    "MTP/MEM_DVFS/papers_tech.md",
     "MTP/MEM_DVFS/undervolt_hbm.md",
+    "MTP/MEM_DVFS/HBM_controller.md",
+    "MTP/MEM_DVFS/hbm_arch.md",
+    "MTP/PredictNcool.md",
+    "MTP/smartCM.md",
+    "mtp_report/new_graphs",
+    "mtp_report",
+    "07 - images/HBM4.webm",
+    "Companies - Allowed for Mtech CSE'24.pdf",
+    "Placement Stats - MTech CSE'26.pdf",
+    "data engg",
+    "resume",
     "MTP/CORE_TO_CHNL",
     "MTP/MEM_DVFS",
-    "projects/coderev-ai",
-    "07 - images/CoMeT_flow-1.png.~tmp",
-    "07 - images/pnc_symmetry-1.png.~tmp",
-    "07 - images/pnc_symmetry.png.~tmp",
-    "MTP/simulation",
     "Untitled.canvas"
   ]
 }
